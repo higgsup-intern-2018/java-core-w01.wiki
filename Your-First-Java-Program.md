@@ -6,5 +6,3 @@ By the end of this exercise, you should understand:
 * How to create and run a simple Java program by using [IntelliJ IDEA](https://www.jetbrains.com/idea/)
 * How to create a simple Java program by using a normal text editor (such as Notepad++), then compile and run this program using commandline (`cmd/terminal`, `javac`, `java`)
 
-# 
-
