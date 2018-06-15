@@ -1,1 +1,0 @@
-Java core exercises on Week 01.
