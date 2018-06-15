@@ -1,1 +1,1 @@
-Welcome to the java-core-w01 wiki!
+Java core exercises on Week 01.
