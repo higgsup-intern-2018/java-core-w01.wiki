@@ -1,6 +1,6 @@
 # Your First Java Program: Hello World
 
-You are to do all of exercises in [this lesson](https://introcs.cs.princeton.edu/java/11hello/).
+You are to study and do all of exercises in [this lesson](https://introcs.cs.princeton.edu/java/11hello/).
 
 By the end of this exercise, you should understand:
 * How to create and run a simple Java program by using [IntelliJ IDEA](https://www.jetbrains.com/idea/)
