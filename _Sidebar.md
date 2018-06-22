@@ -14,5 +14,7 @@
 
 [[7. Generics and Collections]]
 
-*  [[7.1 Bonus]]   
+* [[7.1 General]]
+
+* [[7.1 Bonus]]   
 
