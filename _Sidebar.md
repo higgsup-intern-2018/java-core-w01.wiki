@@ -8,10 +8,11 @@
 
 [[4. Arrays]]
 
-[[5. OOP Part 01: Classes & Objects]]
+[[5. OOP Part 01: Classes and Objects]]
 
-[[6. OOP Part 02: Inheritance & Polymorphism]]
+[[6. OOP Part 02: Inheritance and Polymorphism]]
 
-[[7. Generics & Collections]]
+[[7. Generics and Collections]]
 
-- 7.1 Bonus
+*  [[7.1 Bonus]]   
+
